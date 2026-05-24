@@ -1,0 +1,6 @@
+1,Phone,500.0,10,electronics
+2,Laptop,1200.0,5,electronics
+3,Keyboard,250.0,20,electronics
+4,Mouse,50.0,26,accessories
+5,Shirt,25.0,15,clothing
+6,Trouser,750.0,23,Clothing
